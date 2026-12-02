@@ -1,0 +1,465 @@
+:root {
+  font-family: Roboto, Arial, sans-serif;
+  color: #29495b;
+  font-synthesis: none;
+  font-weight: 400;
+  background: #edf5ff;
+  font-size: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: #f0f1f1;
+}
+
+.signup-shell {
+  width: 100%;
+  min-height: 100%;
+  background: #fff;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  box-shadow: none;
+}
+
+.art-panel {
+  position: relative;
+  overflow: hidden;
+  min-height: 300px;
+  isolation: isolate;
+}
+
+.brand {
+  position: absolute;
+  z-index: 5;
+  left: 20px;
+  top: 20px;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.brand-mark {
+  width: 80px;
+  height: auto;
+  display: block;
+}
+
+.grid-lines {
+  position: absolute;
+  inset: -20%;
+  opacity: .5;
+  width: 800px;
+  height: auto;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.form-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.form-content {
+  width: 100%;
+  max-width: 400px;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: 500;
+  margin: 0 0 13px;
+}
+
+.intro {
+  font-size: 16px;
+  color: #758894;
+  margin: 0 0 30px;
+}
+
+.social-row {
+  display: flex;
+  gap: 12px;
+}
+
+.social {
+  height: 42px;
+  flex: 1;
+  border: 0;
+  border-radius: 0;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  padding: 0 10px;
+  font: inherit;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.social strong {
+  font-size: 22px;
+}
+
+.facebook {
+  background: #2b5c9e;
+}
+
+.linkedin {
+  background: #087eae;
+}
+
+.separator {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  margin: 34px auto;
+  color: #555;
+}
+
+.separator span {
+  height: 1px;
+  width: 108px;
+  background: #e1e5e8;
+}
+
+.separator small {
+  font-size: 11px;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.field {
+  height: 58px;
+  border: 1px solid #e0e4e7;
+  display: flex;
+  flex-direction: column;
+  padding: 6px 10px;
+  color: #8293a0;
+}
+
+.field.active {
+  border-left: 2px solid #3e9cff;
+  padding-left: 9px;
+}
+
+.field:focus-within {
+  border-color: #3497f5;
+  border-left: 2px solid #3497f5;
+  padding-left: 9px;
+  box-shadow: 0 0 0 3px #3497f51a;
+}
+
+.field input {
+  border: 0;
+  outline: 0;
+  font: inherit;
+  color: #26333a;
+  background: transparent;
+  margin-top: 5px;
+  min-width: 0;
+}
+
+.investor-type {
+  border: 0;
+  padding: 0;
+  margin: 38px 0 0;
+}
+
+.investor-type legend {
+  font-size: 18px;
+  padding: 0;
+}
+
+.investor-type>p {
+  color: #758894;
+  margin: 9px 0 24px;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 18px;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #333;
+  white-space: nowrap;
+}
+
+.options input {
+  accent-color: #3497f5;
+  width: 17px;
+  height: 17px;
+  margin: 0;
+}
+
+.options small {
+  font-size: 10px;
+  color: #aeb8bd;
+  margin-left: -4px;
+}
+
+.hint {
+  margin-top: 20px;
+  padding: 12px;
+  width: min(258px, 100%);
+  min-height: 72px;
+  color: #98a0a5;
+  font-size: 12px;
+  line-height: 17px;
+  box-shadow: 0 5px 22px #0000000c;
+}
+
+.terms {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 30px;
+  font-size: 12px;
+  color: #a0a4a7;
+  line-height: 18px;
+}
+
+.terms input {
+  margin: 2px 0 0;
+  accent-color: #3597f4;
+}
+
+.terms a {
+  color: #368fe2;
+  text-decoration: underline;
+}
+
+.form-status {
+  min-height: 18px;
+  margin: 18px 0 -12px;
+  color: #2f7d4b;
+  font-size: 13px;
+}
+
+.form-status.error {
+  color: #b13a3a;
+}
+
+.submit {
+  margin-top: 34px;
+  width: 100%;
+  height: 44px;
+  border: 0;
+  border-radius: 5px;
+  background: #3898f4;
+  color: white;
+  font: 700 14px Roboto, Arial, sans-serif;
+  cursor: pointer;
+}
+
+.submit:hover {
+  background: #2587e5;
+}
+
+.submit:focus-visible,
+.social:focus-visible,
+.terms a:focus-visible {
+  outline: 3px solid #8fc2f5;
+  outline-offset: 3px;
+}
+
+@media (min-width: 768px) {
+  .signup-shell {
+    width: min(92.4vw, 924px);
+    height: 638px;
+    grid-template-columns: 56% 44%;
+  }
+
+  .art-panel {
+    min-height: 0;
+  }
+
+  .grid-lines {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 1;
+  }
+
+  .form-panel {
+    padding: 20px 15px;
+  }
+
+  .brand {
+    left: 34px;
+    top: 28px;
+  }
+
+  .brand-mark {
+    width: 90px;
+  }
+
+  .form-content {
+    width: 340px;
+    max-width: 340px;
+  }
+
+  h1 {
+    font-size: 18px;
+    position: relative;
+    top: 20px;
+    margin: 0 0 30px;
+  }
+
+  .intro {
+    font-size: 12px;
+    margin: 0 0 4px;
+  }
+
+  .social-row {
+    gap: 15px;
+  }
+
+  .social {
+    height: 28px;
+    gap: 10px;
+    padding: 0 10px;
+    font-size: 8px;
+  }
+
+  .social strong {
+    font-size: 14px;
+  }
+
+  .separator {
+    margin: 27px auto 33px;
+  }
+
+  .fields {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .field {
+    height: 38px;
+    padding: 5px 8px;
+    font-size: 9px;
+  }
+
+  .field input {
+    margin-top: 2px;
+    font-size: 10px;
+  }
+
+  .investor-type {
+    margin-top: 38px;
+  }
+
+  .investor-type legend {
+    font-size: 13px;
+  }
+
+  .investor-type>p {
+    margin: 7px 0 24px;
+    font-size: 9px;
+  }
+
+  .options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .options label {
+    gap: 6px;
+    font-size: 9px;
+  }
+
+  .options input {
+    width: 10px;
+    height: 10px;
+  }
+
+  .hint {
+    margin-top: 18px;
+    width: 162px;
+    min-height: 55px;
+    padding: 9px;
+    font-size: 8px;
+    line-height: 11px;
+  }
+
+  .terms {
+    margin-top: 60px;
+    font-size: 8px;
+    line-height: 12px;
+  }
+
+  .terms input {
+    width: 9px;
+    height: 9px;
+  }
+
+  .submit {
+    margin-top: 27px;
+    width: 158px;
+    height: 29px;
+    border-radius: 3px;
+    font-size: 9px;
+  }
+
+  .form-status {
+    min-height: 12px;
+    margin: 8px 0 -10px;
+    font-size: 9px;
+  }
+}
+
+@media (min-width: 1020px) {
+  .signup-shell {
+    width: 924px;
+    height: 638px;
+    grid-template-columns: 56% 44%;
+    box-shadow: 0 8px 20px #315d8710;
+  }
+
+  .art-panel {
+    min-height: 0;
+  }
+
+  .form-panel {
+    padding: 20px 15px;
+  }
+
+  .brand {
+    left: 34px;
+    top: 28px;
+  }
+
+  .brand-mark {
+    width: 90px;
+  }
+
+  .form-content {
+    width: 340px;
+    max-width: 340px;
+  }
+}
