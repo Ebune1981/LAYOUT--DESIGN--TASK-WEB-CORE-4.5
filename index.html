@@ -6,8 +6,8 @@
     <title>Create your iintoo account</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 </head>
 <body>
   <main class="signup-shell">
@@ -24,11 +24,11 @@
 
         <div class="social-row">
           <button class="social facebook" type="button" aria-label="Register with Facebook">
-            <strong>f</strong>
+            <img src="img/facebook.svg" alt="facebook logo" width="20" height="20">
             <span>Register with Facebook</span>
           </button>
           <button class="social linkedin" type="button" aria-label="Register with LinkedIn">
-            <strong>in</strong>
+            <img src="img/linkedin.svg" alt="linkedin logo" width="20" height="20">
             <span>Register with LinkedIn</span>
           </button>
         </div>
@@ -40,7 +40,7 @@
 
         <form id="signup-form">
           <div class="fields">
-            <label class="field" for="email"><span>Email</span><input id="email" name="email" type="email" autocomplete="email" placeholder="gus.goodwin@gmail.com" required></label>
+            <label class="field active" for="email"><span>Email</span><input id="email" name="email" type="email" autocomplete="email" placeholder="gus.goodwin@gmail.com" required></label>
             <label class="field" for="phone"><span>Phone</span><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Your phone number"></label>
           </div>
 
@@ -53,7 +53,7 @@
               <label><input type="radio" name="investor" value="ira"><span>IRA</span></label>
               <label><input type="radio" name="investor" value="trust"><span>Trust</span></label>
             </div>
-            <div class="hint" id="investor-hint" aria-live="polite">I am a natural person investing on my own behalf as a sole proprietor or individual.</div>
+            <div class="hint" id="investor-hint" aria-live="polite"> I am a natural person investing on my own behalf as a sole owner, joint tenant, or tenant in common. .</div>
           </fieldset>
 
           <label class="terms"><input type="checkbox" name="terms" required><span>I agree to the terms and receiving notifications from iintoo <a href="#terms">View full terms</a></span></label>
